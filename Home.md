@@ -35,13 +35,13 @@ given parking lot has some vehicles parked, when get the available rooms, should
 - unhappy path? 所有停车场都挺满了
 - 额外的需求：知道小弟的停车场还有空位么
 ### Tasking
-* given the parking boy has some parking lot that any is not full, when the boy park the vehicle, then should be succss.
+* given the parking boy has two parking lots with 1 rooms,  when boy park one Vehicle, then the boy should know the his own parking lot is not full
+* given the parking boy has two parking lots with 1 rooms,  when boy park two Vehicle, then the boy should know the his own parking lot is not full
 * given the parking boy has some parking lots that are full, when boy park the vehicle, then should be throw exp
 * given the parking boy has two parking lots with 1 rooms，when he/she park the vehicle, then first parking lot is full and the second is empty
 * given the parking boy has two parking lots with 1 rooms, the first is full, and the second is empty, when he/she park the vehicle, then first parking lot is full and the second is full. 
 
-* given the parking boy has two parking lots with 1 rooms,  when boy park one Vehicle, then the boy should know the his own parking lot is not full
-* given the parking boy has two parking lots with 1 rooms,  when boy park two Vehicle, then the boy should know the his own parking lot is not full
+
 
 * given the parking boy, when boy park the car,when the boy could pick the parked vehicle with ticket
 * given the invalid ticket, when the boy could pick vehicle by this ticket, then should be null
