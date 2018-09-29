@@ -38,8 +38,9 @@ given parking lot has some vehicles parked, when get the available rooms, should
 * given the parking boy has two parking lots with 1 rooms,  when boy park one Vehicle, then the boy should know the his own parking lot is not full
 * given the parking boy has two parking lots with 1 rooms,  when boy park two Vehicle, then the boy should know the his own parking lot is not full
 * given the parking boy has some parking lots that are full, when boy park the vehicle, then should be throw exp
-* given the parking boy has two parking lots with 1 rooms，when he/she park the vehicle, then first parking lot is full and the second is empty
-* given the parking boy has two parking lots with 1 rooms, the first is full, and the second is empty, when he/she park the vehicle, then first parking lot is full and the second is full. 
+
+* given the parking boy has two parking lots not full，when he/she park the vehicle, then get the enough rooms
+* given the parking boy has two parking lots full, when he/she park the vehicle, then get the not enough rooms
 
 
 
